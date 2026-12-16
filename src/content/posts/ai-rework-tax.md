@@ -8,6 +8,7 @@ canonicalURL: "https://speedscale.com/blog/ai-rework-tax/"
 
 > Originally published on [speedscale.com](https://speedscale.com/blog/ai-rework-tax/).
 
+I ran a second experiment to see which bug types improved and whether a service map helped. [Read the follow-up](/posts/ai-rework-tax-which-bugs/).
 
 Everyone wants an AI agent factory in 2026. Autonomous agents fixing bugs and shipping features while you sleep. I've been building toward that myself.
 
