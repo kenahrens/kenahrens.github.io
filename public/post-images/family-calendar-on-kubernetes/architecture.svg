@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="790" viewBox="0 0 1200 790" role="img" aria-labelledby="title desc">
+  <title id="title">Homelab clients and services on a single Raspberry Pi 5</title>
+  <desc id="desc">A DietPi kiosk and a developer workstation connect to services on one Raspberry Pi 5 running k3s. The kiosk displays Home Assistant. The workstation displays Grafana, which reads VictoriaMetrics. The Pi also hosted experiments with AI tools. Home Assistant requests 10 GiB of persistent storage. Argo CD deploys configuration from GitHub. Sealed Secrets uses private keys in the cluster to decrypt credentials stored in Git. Home Assistant was configured to back up to Google Drive. Backup availability is unverified.</desc>
+  <defs>
+    <style>
+      text { font-family:"Helvetica Neue",Arial,sans-serif; fill:#152d43 }
+      .head { font-size:34px; font-weight:700 }
+      .name { font-size:30px; font-weight:700 }
+      .sub { font-size:25px; fill:#40576a }
+      .line { stroke:#0576b0; fill:none; stroke-width:4; stroke-linecap:round; stroke-linejoin:round }
+      .icon { stroke:#0576b0; fill:none; stroke-width:4; stroke-linecap:round; stroke-linejoin:round }
+    </style>
+  </defs>
+  <rect width="1200" height="790" fill="#fff"/>
+  <g id="pi5">
+    <rect x="399" y="22" width="409" height="746" rx="19" fill="#eff7fc" stroke="#96c6e1" stroke-width="2"/>
+    <g text-anchor="middle">
+      <text class="head" x="604" y="77">Raspberry Pi 5</text>
+      <text class="sub" style="font-size:23px" x="604" y="115">k3s · 16 GB RAM · 256 GB SSD</text>
+      <path d="M425 141H782M464 286H780M464 404H780M425 522H782M425 641H782" stroke="#bbd9eb" stroke-width="2"/>
+      <text class="name" x="624" y="184">Home Assistant</text>
+      <text class="sub" x="624" y="221">Family calendar</text>
+      <text class="sub" style="font-size:24px" x="624" y="256">10 GiB persistent storage</text>
+      <text class="name" x="624" y="335">Grafana</text>
+      <text class="sub" x="624" y="371">Uses VictoriaMetrics</text>
+      <text class="name" x="624" y="453">AI tools</text>
+      <text class="sub" x="624" y="489">Agent experiments</text>
+      <text class="name" x="604" y="572">Argo CD</text>
+      <text class="sub" x="604" y="608">Deploys the apps</text>
+      <text class="name" x="604" y="691">Sealed Secrets</text>
+      <text class="sub" x="604" y="728">Decrypts credentials</text>
+    </g>
+  </g>
+  <g id="clients">
+    <text class="head" x="33" y="77">Clients</text>
+    <g transform="translate(0 16)">
+    <path class="icon" d="M37 181H88V217H37Z M63 217V228 M49 228H77"/>
+    <text class="name" x="110" y="194">Pi 3 kiosk</text>
+    <text class="sub" x="110" y="230">DietPi · Chromium</text>
+    <path class="icon" d="M39 303H86V336H39Z M33 336H92L87 343H38Z"/>
+    <text class="name" x="110" y="317">Developer</text>
+    <text class="name" x="110" y="352">workstation</text>
+    <circle cx="62" cy="449" r="23" stroke="#849bad" stroke-width="3" stroke-dasharray="6 5" fill="none"/>
+    <path d="M52 449H72M62 439V459" stroke="#677f92" stroke-width="3" stroke-linecap="round"/>
+    <text class="sub" x="110" y="441">More clients</text>
+    <text class="sub" x="110" y="477">planned</text>
+    <path class="line" d="M328 203H335Q347 203 347 215V326H295M347 326H449M438 315L449 326 438 337M416 326V215Q416 203 428 203H449M438 192L449 203 438 214M416 326V437Q416 449 428 449H449M438 438L449 449 438 460"/>
+    <path d="M282 449H335Q347 449 347 437V334" stroke="#849bad" stroke-width="3" stroke-dasharray="8 7" fill="none"/>
+    <circle cx="347" cy="326" r="6" fill="#0576b0"/>
+    <circle cx="416" cy="326" r="6" fill="#0576b0"/>
+    </g>
+  </g>
+  <g id="external">
+    <text class="head" x="895" y="77">Cloud services</text>
+    <path class="line" d="M820 219H875M862 207L875 219 862 231M875 581H820M833 569L820 581 833 593"/>
+    <text x="895" y="194" class="name">Google Drive</text>
+    <text x="895" y="230" class="sub">Backups configured</text>
+    <text x="895" y="264" class="sub">Restore unverified</text>
+    <text x="895" y="572" class="name">GitHub</text>
+    <text x="895" y="608" class="sub">App configuration</text>
+    <text x="895" y="642" class="sub">and encrypted secrets</text>
+  </g>
+</svg>
