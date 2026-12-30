@@ -63,9 +63,10 @@
       "postcss-selector-parser@6": "^6.1.5",
       "postcss-selector-parser@7": "^7.2.1",
       "fflate@0.7": "^0.7.5",
-      "minimatch@10": "^11.0.10",
+      "minimatch@10": "^11.0.25",
       "css-what": "^8.1.0",
-      "semver@7": "^7.8.6"
+      "semver@7": "^7.8.6",
+      "svgo>css-select": "^7.0.0"
     }
   }
 }
