@@ -5,35 +5,39 @@ Source for [kahrens.com](https://kahrens.com), my personal site and blog. Built 
 ## Develop
 
 ```bash
-npm install
-npm run dev      # local dev server at http://localhost:4321
-npm run build    # production build to dist/
-npm run preview  # preview the production build
+pnpm install
+pnpm dev         # local dev server at http://localhost:4321
+pnpm build       # production build to dist/
+pnpm preview     # preview the production build
+pnpm check       # Astro type check
+pnpm lint        # ESLint
 ```
 
 ## Structure
 
-- `src/pages/` — routes (`index`, `about`, `blog/`)
-- `src/content/blog/` — blog posts in Markdown (see `src/content.config.ts` for frontmatter schema)
-- `src/layouts/Base.astro` — site shell
+- `src/pages/` — routes (`index`, `about`, `posts/`, `tags/`, `search`, `404`, `rss.xml`, `robots.txt`)
+- `src/content/posts/` — blog posts in Markdown (see `src/content.config.ts` for frontmatter schema)
+- `src/content/pages/` — standalone pages such as `about.md`
+- `src/layouts/Layout.astro` — site shell, `src/layouts/PostLayout.astro` — post layout
 - `src/styles/global.css` — all styles
+- `astro-paper.config.ts` — site config (title, URLs, socials, features)
 - `public/` — static assets and the `CNAME` for the custom domain
 
 ## Writing a post
 
-Add a Markdown file under `src/content/blog/`:
+Add a Markdown file under `src/content/posts/`:
 
 ```yaml
 ---
 title: "Post title"
 description: "One-line summary for SEO and listings."
-pubDate: 2026-06-15
+pubDatetime: 2026-06-15T09:00:00Z
 tags: ["tag1", "tag2"]
 draft: true   # omit or set false to publish
 ---
 ```
 
-Draft posts show in `npm run dev` but are excluded from production builds.
+Draft posts show in `pnpm dev` but are excluded from production builds.
 
 ## Deploy
 
